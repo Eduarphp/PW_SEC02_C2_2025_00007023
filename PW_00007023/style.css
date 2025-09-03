@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: rgb(173, 155, 177);
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+}
+
+main {
+  padding: 20px;
+}
+
+.columnas {
+  display: flex;
+  gap: 10px;
+}
+
+.filas {
+  display: block;
+}
+
+.ciudad {
+  background: rgb(166, 181, 213);
+  padding: 15px;
+  border: 1px solid #000000;
+  flex: 1;
+}
+
+footer {
+  background: lightgray;
+  text-align: center;
+  padding: 15px;
+}
+
+#zonaFooter img {
+  max-width: 200px;
+  margin-top: 10px;
+}
